@@ -8,7 +8,6 @@ import java.time.DayOfWeek
 object TransactionRepository {
 
     private val transactions = mutableListOf(
-        // Requested Mock Data for Comparison
         Transaction(101, "Spotify", -10.99, LocalDate.of(2024, 12, 10), "Subs", TransactionType.SUBSCRIPTION, RepeatType.MONTHLY),
         Transaction(102, "Netflix", -15.99, LocalDate.of(2025, 1, 15), "Subs", TransactionType.SUBSCRIPTION, RepeatType.MONTHLY),
         Transaction(103, "ChatGPT Pro", -20.00, LocalDate.of(2025, 1, 20), "Subs", TransactionType.SUBSCRIPTION, RepeatType.MONTHLY),
