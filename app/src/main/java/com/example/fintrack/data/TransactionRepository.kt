@@ -12,7 +12,6 @@ object TransactionRepository {
         Transaction(102, "Netflix", -15.99, LocalDate.of(2025, 1, 15), "Subs", TransactionType.SUBSCRIPTION, RepeatType.MONTHLY),
         Transaction(103, "ChatGPT Pro", -20.00, LocalDate.of(2025, 1, 20), "Subs", TransactionType.SUBSCRIPTION, RepeatType.MONTHLY),
         Transaction(104, "iCloud", -2.99, LocalDate.of(2025, 1, 5), "Subs", TransactionType.SUBSCRIPTION, RepeatType.MONTHLY),
-        
         Transaction(1, "Salary", 3000.0, LocalDate.now().withDayOfMonth(1), "Income", TransactionType.INCOME, RepeatType.MONTHLY),
         Transaction(3, "Rent", -1200.0, LocalDate.now().withDayOfMonth(5), "Expenses", TransactionType.EXPENSE, RepeatType.MONTHLY),
         Transaction(4, "Coffee", -5.5, LocalDate.now().minusDays(1), "Expenses", TransactionType.EXPENSE, RepeatType.NONE)
